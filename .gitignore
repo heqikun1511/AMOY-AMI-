@@ -1,3 +1,14 @@
-build/*
-.devcontainer/*
-.vscode/*
+build/
+sdkconfig.old
+*.bin
+*.elf
+*.o
+*.d
+*.map
+__pycache__/
+*.pyc
+.vscode/
+*.csv
+managed_components/
+main/ui/ui_image_logo.c
+main/ui/ui_image_main.c

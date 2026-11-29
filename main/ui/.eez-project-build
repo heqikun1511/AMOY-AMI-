@@ -1,0 +1,25 @@
+{
+  "files": [
+    "actions.h",
+    "fonts.h",
+    "images.c",
+    "images.h",
+    "screens.c",
+    "screens.h",
+    "structs.h",
+    "styles.c",
+    "styles.h",
+    "ui.c",
+    "ui.h",
+    "ui_font_aaa.c",
+    "ui_font_font_race.c",
+    "ui_font_orbiter_bold_100.c",
+    "ui_font_orbitron_bold_20.c",
+    "ui_font_orbitron_bold_25.c",
+    "ui_font_orbitron_bold_30.c",
+    "ui_font_orbitron_bold_40.c",
+    "ui_font_orbitron_bold_50.c",
+    "ui_image_main.c",
+    "vars.h"
+  ]
+}
